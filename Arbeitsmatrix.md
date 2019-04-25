@@ -9,3 +9,7 @@
 **Architektur**
 * Hendrik --> 50%
 * Dennis --> 50%
+
+**Wiki**
++ Hendrik --> 50%
+* Dennis --> 50%
