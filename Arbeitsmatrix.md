@@ -11,5 +11,5 @@
 * Dennis --> 50%
 
 **Wiki**
-+ Hendrik --> 50%
+* Hendrik --> 50%
 * Dennis --> 50%
