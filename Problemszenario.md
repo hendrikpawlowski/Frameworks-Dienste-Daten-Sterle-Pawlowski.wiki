@@ -1,4 +1,4 @@
-# Problemszenario: Marskolonialisierung
+# Marskolonialisierung
 
 In den letzten Jahren ist das Ziel einer Kolonialisierung des Mars deutlich konkreter und realistischer geworden. Weltraumorganisationen, wie NASA oder SpaceX, planen erste bemannte Missionen ab 2030.
 Für diese Kolonialisierung sind geeignete IT-Systeme notwendig. So müssen Astronauten über Änderungen bestimmter Messwerte informiert werden und zusätzliche Daten zu den eigenen Aufgaben erhalten. Außerdem müssen die Astronauten auch mit Informationen von zu Hause versorgt werden, um die eigene Moral hoch zu halten. Hinzu kommt, dass eine einfache Übertragung im Schnitt zwischen 13 und 24 Minuten dauert, was zusätzlich berücksichtigt werden muss. Darüber hinaus sollen die Astronauten auch erstmals Zugriff auf Daten aus dem Internet erhalten.
