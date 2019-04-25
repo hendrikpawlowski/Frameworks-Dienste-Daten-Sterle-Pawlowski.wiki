@@ -1,0 +1,1 @@
+![Domänenmodell](C:\Users\Dennis\Desktop\TH Kram\4.Semester\Frameworks, Dienste, Daten im Web\Frameworks-Dienste-Daten-Sterle-Pawlowski\Material\Domänenmodell)
