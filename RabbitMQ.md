@@ -1,5 +1,10 @@
+# Was ist ein Message Broker?
+
+Ein Message Broker ist ein Softwareprogramm, das als Middle Ware dient und auf Basis eines bestimmten Protokolls Nachrichten empfängt und an bestimmte Empfänger weiterleitet. Dabei werden die Nachrichten vom Protokoll des Senders in das Protokoll des Empfängers übersetzt (sofern diese unterschiedlich sind). Der Message Broker kann in andere Anwendungen eingebunden werden, um eine effektive Nachrichtenübermittlung innerhalb der Anwendung zu ermöglichen. Er dient dabei als Vermittler von Nachrichten und kann deshalb eingesetzt werden, um eine effiziente Kommunikation zwischen Sendern und Empfängern zu schaffen, auch wenn diese auf verschiedenen Protokollen basieren.
+
 # Was ist RabbitMQ?
 
 RabbitMQ ist ein Open Source Message Broker, welcher auf Basis des Advanced Message Queuing Protocol fungiert. RabbitMQ ist in der Programmiersprache Erlang geschrieben, jedoch lässt sich der Message Broker aufgrund von diversen Bibliotheken in verschiedene Programmiersprachen einbinden. Außerdem bietet RabbitMQ verschiedene Möglichkeiten um eine asynchrone Kommunikation umsetzen (z.B. Queues, Publish-Subscribe).
 
 # Betrachtung von Alternativen
+Neben RabbitMQ haben wir uns andere Message Broker, wie ActiveMQ und Kafka angeschaut und diese in Betracht gezogen. Jedoch haben wir uns recht schnell für RabbitMQ entschieden, da dieser Message Broker eine gewisse Universalität bietet, aufgrund der vielen Bibliotheken, die dieser bereitstellt. Außerdem stellt die Homepage viele Tutorials und Erklärungen für die Implementierung des Message Brokers bereit, wodurch wir uns schnell mit diesem vertraut machen konnten. Zwar bieten die anderen Message Broker ebenfalls Vorteile, z.B. bietet Kafka die Möglichkeit die Nachrichten effizient zu speichern oder ActiveMQ die Möglichkeit des Clustering und der Verteilung, jedoch brauchen wir diese Vorteile für unseren Anwendungsfall nicht zwangsläufig. RabbitMQ ließ sich schnell in unser Projekt einbinden und ermöglicht eine effiziente asynchrone Kommunikation, daher haben wir uns letzten Endes für RabbitMQ entschieden
