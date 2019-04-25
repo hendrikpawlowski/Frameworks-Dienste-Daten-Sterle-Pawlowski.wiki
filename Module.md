@@ -13,4 +13,4 @@ Dieses Modul misst die Luftfeuchtigkeit, in den Räumen, in welchen Nahrung ange
 Dieses Modul ist dazu da, generelle Nachrichten, wie bspw. Status-Updates von der Raumstation zur Erde zu schicken
 
 
-_Wir haben in den einzelnen Modulen zum testen mit Dummy-Daten gearbeitet_
+_(Wir haben in den einzelnen Modulen zum testen mit Dummy-Daten gearbeitet)_
