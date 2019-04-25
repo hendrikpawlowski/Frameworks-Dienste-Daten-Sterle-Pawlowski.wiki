@@ -1,7 +1,7 @@
 # Module die wir in unseren Dateien eingebunden haben:
 
 ## amqp
-Ermöglicht die Verwendung von RabbitMQ als Nachrichtenübermittlung
+Ermöglicht die Verwendung von RabbitMQ zur Nachrichtenübermittlung
 
 ## http
 Ermöglicht es Anfragen (Requests) an Server zu schicken und einen Server zu erstellen
