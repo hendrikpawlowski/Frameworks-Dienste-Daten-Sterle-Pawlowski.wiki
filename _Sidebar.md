@@ -3,6 +3,7 @@
 * [Domänenmodell](https://github.com/hendrikpawlowski/Frameworks-Dienste-Daten-Sterle-Pawlowski/wiki/Domänenmodell)
 * [Kommunikation und Events](https://github.com/hendrikpawlowski/Frameworks-Dienste-Daten-Sterle-Pawlowski/wiki/Kommunikation-und-Events)
 * [RabbitMQ](https://github.com/hendrikpawlowski/Frameworks-Dienste-Daten-Sterle-Pawlowski/wiki/RabbitMQ)
+* [Module]()
 * [Architektur](https://github.com/hendrikpawlowski/Frameworks-Dienste-Daten-Sterle-Pawlowski/wiki/Architektur)
 * [Anwendungslogik](https://github.com/hendrikpawlowski/Frameworks-Dienste-Daten-Sterle-Pawlowski/wiki/Anwendungslogik)
 * [Ausführung](https://github.com/hendrikpawlowski/Frameworks-Dienste-Daten-Sterle-Pawlowski/wiki/Ausf%C3%BChrung)
