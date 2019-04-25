@@ -1,11 +1,11 @@
-- **Code**
+**Code**
 * Hendrik --> 60%
 * Dennis --> 40%
 
-- ****Domänenmodell
+**Domänenmodell**
 * Hendrik --> 50%
 * Dennis --> 50%
 
-- ****Architektur
+**Architektur**
 * Hendrik --> 50%
 * Dennis --> 50%
