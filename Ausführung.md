@@ -1,14 +1,14 @@
-## Kontrollzentrum auf dem Mars
+**Kontrollzentrum auf dem Mars**
 
 cd ./raumstation
 node controlcenter.js
 
-## Kontrollzentrum auf der Erde
+**Kontrollzentrum auf der Erde**
 
 cd ./erde
 node controlcenter.js
 
-## Botanik API
+**Botanik API**
 
 cd ./botanikAPI
 node server.js
