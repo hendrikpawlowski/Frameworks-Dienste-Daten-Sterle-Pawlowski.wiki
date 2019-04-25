@@ -1,0 +1,1 @@
+Um die Projektaufgabe zu realisieren haben wir uns dafür entschieden einzelne Module zu schreiben, die Test-Daten versenden sollen. Diese Module lassen sich auf der Raumstation finden und sind bspw. dazu da, die Temperatur in dem Raum zu messen, in welchem Nahrung angebaut wird.
