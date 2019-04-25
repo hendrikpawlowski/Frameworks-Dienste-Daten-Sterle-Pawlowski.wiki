@@ -4,4 +4,5 @@
 * [Kommunikation und Events](https://github.com/hendrikpawlowski/Frameworks-Dienste-Daten-Sterle-Pawlowski/wiki/Kommunikation-und-Events)
 * [RabbitMQ](https://github.com/hendrikpawlowski/Frameworks-Dienste-Daten-Sterle-Pawlowski/wiki/RabbitMQ)
 * [Architektur](https://github.com/hendrikpawlowski/Frameworks-Dienste-Daten-Sterle-Pawlowski/wiki/Architektur)
+* [Anwendungslogik]()
 * [Ausführung](https://github.com/hendrikpawlowski/Frameworks-Dienste-Daten-Sterle-Pawlowski/wiki/Ausf%C3%BChrung)
