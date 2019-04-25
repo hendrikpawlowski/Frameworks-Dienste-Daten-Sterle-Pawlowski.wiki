@@ -6,4 +6,5 @@
 * [Module](https://github.com/hendrikpawlowski/Frameworks-Dienste-Daten-Sterle-Pawlowski/wiki/Module)
 * [Architektur](https://github.com/hendrikpawlowski/Frameworks-Dienste-Daten-Sterle-Pawlowski/wiki/Architektur)
 * [Anwendungslogik](https://github.com/hendrikpawlowski/Frameworks-Dienste-Daten-Sterle-Pawlowski/wiki/Anwendungslogik)
+* [JS-Module](https://github.com/hendrikpawlowski/Frameworks-Dienste-Daten-Sterle-Pawlowski/wiki/JS-Module)
 * [Ausführung](https://github.com/hendrikpawlowski/Frameworks-Dienste-Daten-Sterle-Pawlowski/wiki/Ausf%C3%BChrung)
