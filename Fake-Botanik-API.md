@@ -1,0 +1,1 @@
+Um einen Vergleich zwischen den aufgezeichneten Daten auf dem Mars und vorhandenen Daten auf der Erde realisieren zu können, haben wir uns dafür entschieden einen Fake-Server mit Informationen über Nahrungsmittel zu schreiben. Dieser Fake-Server reagiert lediglich auf ein GET und gibt ein JSON Objekt zurück, in welchem die gewünschten Daten stehen.
