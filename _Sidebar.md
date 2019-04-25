@@ -7,4 +7,5 @@
 * [Anwendungslogik](https://github.com/hendrikpawlowski/Frameworks-Dienste-Daten-Sterle-Pawlowski/wiki/Anwendungslogik)
 * [Architektur](https://github.com/hendrikpawlowski/Frameworks-Dienste-Daten-Sterle-Pawlowski/wiki/Architektur)
 * [NodeJS-Module](https://github.com/hendrikpawlowski/Frameworks-Dienste-Daten-Sterle-Pawlowski/wiki/NodeJS-Module)
+* [Fake-Botanik-API]()
 * [Ausführung](https://github.com/hendrikpawlowski/Frameworks-Dienste-Daten-Sterle-Pawlowski/wiki/Ausf%C3%BChrung)
