@@ -1,0 +1,1 @@
+![Architektur](https://github.com/hendrikpawlowski/Frameworks-Dienste-Daten-Sterle-Pawlowski/blob/master/Material/Konzept.png)
