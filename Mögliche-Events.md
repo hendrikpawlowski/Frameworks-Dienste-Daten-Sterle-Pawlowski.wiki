@@ -66,3 +66,37 @@ _geschickt von dem luftdruckRegler_
 ```
 
 _geschickt von dem versorgungsSystem_
+
+***
+
+### Analyseergebnisse und aktuelle Position des Mars Rovers
+
+```json
+{
+  "position": {
+    "x": 20,
+    "y": 20
+  },
+  "analysis": {
+    "oxygen": "75.02",
+    "carbon": "95.50",
+    "nitrogen": "79.91",
+    "unknown": "80.78"
+  }
+}
+```
+
+_geschickt vom Mars Rover_
+
+***
+
+### Positionszuweisung
+
+```json
+{
+"x": 10,
+"y": 10
+}
+```
+
+_geschickt vom Forschungszentrum_
