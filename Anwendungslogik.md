@@ -8,4 +8,4 @@ Des weiteren existiert ein Dashboard, das für alle Astronauten sichtbar ist, au
 
 ## Anwendungslogik Forschung
 
-Unsere zweite Anwendungslogik besteht aus einem Mars-Rover, der sich auf dem Mars fortbewegt und Analyseergebnisse von der Mars-Oberfläche publiziert. In einem Forschungs-Zentrum auf der Erde kann dann entschieden werden welche Positionen untersucht werden sollen und diese neuen Koordinaten werden als Event an den Mars-Rover geschickt.
+Unsere zweite Anwendungslogik besteht aus einem Mars-Rover, der sich auf dem Mars fortbewegt und Analyseergebnisse von der Mars-Oberfläche publiziert. In einem Forschungs-Zentrum auf der Erde kann dann entschieden werden welche Positionen untersucht werden sollen und diese neuen Koordinaten werden als Event an den Mars-Rover geschickt. Die Analyseergebnisse werden, abhängig davon, ob die erhaltene Position bereits untersucht worden ist, abgespeichert.
