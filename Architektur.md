@@ -14,4 +14,3 @@ Auf der Erde befindet sich ein "versorgungsZenrumErde", welches die Events über
 Was wir leider aus Zeitgründen aus der Architektur nicht implementieren konnten:
 * sauerstoffTank
 * phWertRegulierer
-* Kommunikation zwischen Mars Rover und Astronauten
