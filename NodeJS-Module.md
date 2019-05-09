@@ -12,3 +12,6 @@ Ermöglicht einlesen von Daten über die Konsole
 ## fs
 Ermöglicht Lesen und Bearbeiten von JSON files
 
+## inquirer
+Ermöglicht einlesen von mehreren Daten über die Konsole
+
