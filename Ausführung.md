@@ -1,4 +1,4 @@
-**Forschungszentrum**
+**Forschungszentrum (sollte vor Mars Rover gestartet werden)**
 
 cd src/Erde\
 _node forschungsZentrum.js_
