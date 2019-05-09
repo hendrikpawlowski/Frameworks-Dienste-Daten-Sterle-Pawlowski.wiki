@@ -1,0 +1,1 @@
+Um auf dem Mars Pflanzen anzubauen, werden die gemessenen Versorgungsdaten an das Forschungszentrum auf der Erde geschickt. Dort werden Anfragen an trefle.io geschickt, um diese mit 
