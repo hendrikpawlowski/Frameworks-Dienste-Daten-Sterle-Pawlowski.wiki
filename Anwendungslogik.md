@@ -1,9 +1,11 @@
 Nachdem die Module ihre Daten aufgezeichnet haben, werden diese über einen Message Broker zur Erde gesendet. Auf der Erde findet die jeweilige Anwendungslogik statt:
 
-## Anwendungslogik Nahrungsmodule
+## Anwendungslogik Versorgung
 
-Auf der Erde kommen die Daten (Temperatur/Luftfeuchtigkeit der Nahrung auf dem Mars) an. Um einen Vergleich zu realisieren wird nun eine API angesprochen, die Eichwerte für die jeweiligen Nahrungsmittel liefert. Die Anwendungslogik besteht darin, dass diese zwei Daten (vom Mars und von der Erde) miteinander verglichen werden und eine Antwort formuliert wird, ob die Temperatur/Luftfeuchtigkeit ok ist, oder um wie viel diese Werte erhöht oder erniedrigt werden sollen. Diese Antwort wird schließlich zum Kontrollzentrum auf dem Mars zurückgeschickt.
+In der Raumstation auf dem Mars existieren verschiedene Lebenserhaltungsgerätschaften, welche Messdaten, wie bspw. Temperatur, phWert, etc. aufzeichnen und publizieren. Auf der Erde werden diese Daten von einem Forschungs-Zentrum empfangen, das daraufhin eine öffentliche API mit Idealwerten anfragt. Diese beiden Datensätze werden verglichen und eine entsprechende Antwort (Ist die Temperatur für Kartoffeln in Ordnung?) wird formuliert und publiziert. Ein sogenanntes Versorgungs-System subscribed diese Antwort und kann bpsw. die Klimaanlage dementsprechend einstellen.
+Auch ein Astronaut kann die Temperatur in einem bestimmten Raum über sein "endgerät" ändern. Hierbei kann der Astronaut Eingaben tätigen, die dann als Event publiziert und von dem Versorgungs-System empfangen werden.
+Des weiteren existiert ein Dashboard, das für alle Astronauten sichtbar ist, auf dem Alarme angezeigt werden. Bisher haben wir implementiert, dass bei einem Luftdruckabfall ein Alarm publiziert wird, der dann auf dem Dashboard angezeigt wird.
 
-## Anwendungslogik Nachrichtenmodul
+## Anwendungslogik Forschung
 
-Das Nachrichtenmodul folgt keiner weiteren Anwendungslogik, sondern dient lediglich zur Kommunikation zwischen Mars und Erde.
+Unsere zweite Anwendungslogik besteht aus einem Mars-Rover, der sich auf dem Mars fortbewegt und Analyseergebnisse von der Mars-Oberfläche publiziert. In einem Forschungs-Zentrum auf der Erde kann dann entschieden werden welche Positionen untersucht werden sollen und diese neuen Koordinaten werden als Event an den Mars-Rover geschickt.
