@@ -1,9 +1,9 @@
 **Forschungszentrum**
 
 cd src/Erde
-node forschungsZnetrum.js
+_node forschungsZentrum.js_
 
 **Mars Rover**
 
 cd src/raumstation/forschung
-node marsRover.js
+_node marsRover.js_
