@@ -1,4 +1,4 @@
-**Code**
+# **Code**
 
 ## Raumstation
 
@@ -28,14 +28,18 @@
 * Hendrik --> 30%
 * Dennis --> 70%
 
-**Domänenmodell**
+### Botanik API (trefle.io)
+* Hendrik --> 30%
+* Dennis --> 70%
+
+# **Domänenmodell**
 * Hendrik --> 50%
 * Dennis --> 50%
 
-**Architektur**
+# **Architektur**
 * Hendrik --> 50%
 * Dennis --> 50%
 
-**Wiki**
+# **Wiki**
 * Hendrik --> 50%
 * Dennis --> 50%
