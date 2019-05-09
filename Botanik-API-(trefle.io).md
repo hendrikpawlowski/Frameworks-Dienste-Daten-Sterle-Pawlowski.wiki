@@ -15,3 +15,5 @@ Um auf dem Mars Pflanzen anzubauen, werden die gemessenen Versorgungsdaten an da
 "effekt": "change",
 "wert": 25
 }`
+
+treflie.io ist eine API, die offene Daten über alle Pflanzen der Erde bereitstellt. Dadurch können wir beispielsweise auf die notwendige Mindesttemperatur einer Pflanze zugreifen.
