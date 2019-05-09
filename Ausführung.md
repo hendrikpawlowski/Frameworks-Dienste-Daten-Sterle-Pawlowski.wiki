@@ -1,14 +1,9 @@
-**Kontrollzentrum auf dem Mars**
+**Forschungszentrum**
 
-cd ./raumstation
-node controlcenter.js
+cd src/Erde
+node forschungsZnetrum.js
 
-**Kontrollzentrum auf der Erde**
+**Mars Rover**
 
-cd ./erde
-node controlcenter.js
-
-**Botanik API**
-
-cd ./botanikAPI
-node server.js
+cd src/raumstation/forschung
+node marsRover.js
