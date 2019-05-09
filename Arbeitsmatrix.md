@@ -1,6 +1,6 @@
 # **Code**
 
-## Raumstation
+## Raumstation/Mars
 
 ### Versorgungsmittel
 * Hendrik --> 70%
